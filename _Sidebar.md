@@ -1,8 +1,8 @@
 <h3>Setup</h3>
 <details><summary>config.yaml</summary>
 <ul>
-  <li><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/config.yaml">/</a></li>
-  <li><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/config.yaml-endpoint">/endpoints</a></li>
+  <li><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/config.yaml">config.yaml/</a></li>
+  <li><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/config.yaml-endpoint">config.yaml/endpoints</a></li>
   <li><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/Time-Zones">Time Zones</a></li>
   <li><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/Endpoints">Endpoint Types</a></li>
 </ul>
