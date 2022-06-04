@@ -1,5 +1,3 @@
-## config.yaml
-
 All settings of the server are defined in this yaml file.
 
 | Property    | Type             | Description                                                                                                          |
