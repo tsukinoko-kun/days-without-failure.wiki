@@ -1,4 +1,4 @@
-<h3><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/build">Build</a></h3>
+<h3><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/Build">Build</a></h3>
 
 <h3>Setup</h3>
 
@@ -17,4 +17,4 @@
 </ul>
 </details>
 
-<h3><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/use">Use</a></h3>
+<h3><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/Use">Use</a></h3>
