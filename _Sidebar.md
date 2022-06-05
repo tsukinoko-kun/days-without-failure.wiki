@@ -1,3 +1,5 @@
+<h3><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/build">Build</a></h3>
+
 <h3>Setup</h3>
 
 <details><summary>config.yaml</summary>
