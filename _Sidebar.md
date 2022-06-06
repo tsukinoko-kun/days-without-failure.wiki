@@ -11,6 +11,6 @@
 </ul>
 </details>
 
-<h3><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/.env">.env</a></h3>
+<h3>&#9654; <a href="https://github.com/Frank-Mayer/days-without-failure/wiki/.env">.env</a></h3>
 
 <h3><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/Use">Use</a></h3>
