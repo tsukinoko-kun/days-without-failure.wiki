@@ -11,10 +11,6 @@
 </ul>
 </details>
 
-<details><summary>.env</summary>
-<ul>
-  <li><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/env-jenkins">Jenkins</a></li>
-</ul>
-</details>
+<h3><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/.env">.env</a></h3>
 
 <h3><a href="https://github.com/Frank-Mayer/days-without-failure/wiki/Use">Use</a></h3>
