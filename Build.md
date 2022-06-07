@@ -27,3 +27,4 @@ Run the created Jar file using `java -jar {jar file name}`.
 The only relevant binary is the Jar file.
 
 If you start the server for the first time, an example configuration will be generated.
+All related files (`config.yaml` and `.env`) must be located in the working directory, from where you want the server to start.
