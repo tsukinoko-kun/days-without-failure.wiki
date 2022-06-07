@@ -1,4 +1,7 @@
-Make sure JDK is installed correctly. Binaries will be generated into the `target` directory inside the repo.
+Make sure [JDK](https://www.oracle.com/java/technologies/downloads) is installed correctly.
+Binaries will be generated into the `target` directory inside the repo.
+
+Run the created Jar file using `java -jar {jar file name}`.
 
 ### IntelliJ IDEA
 
