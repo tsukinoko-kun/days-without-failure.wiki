@@ -21,3 +21,9 @@ Run the created Jar file using `java -jar {jar file name}`.
 ```powershell
 .\mvnw.cmd package -f pom.xml
 ```
+
+## Installation
+
+The only relevant binary is the Jar file.
+
+If you start the server for the first time, an example configuration will be generated.
