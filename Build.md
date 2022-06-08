@@ -1,4 +1,4 @@
-Make sure [JDK](https://www.oracle.com/java/technologies/downloads) is installed correctly.
+Make sure [JDK](https://www.oracle.com/java/technologies/downloads) (≥17) is installed correctly.
 
 ### IntelliJ IDEA
 
