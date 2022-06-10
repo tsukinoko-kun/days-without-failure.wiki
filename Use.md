@@ -7,6 +7,7 @@ port: 12345
 basepath: /dwf
 debug: false
 timezone: Europe/Berlin
+logLevel: WARN
 endpoints:
 - path: j
   url: https://frank-mayer.io/jenkins
